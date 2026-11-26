@@ -32,12 +32,14 @@ A static links homepage for public project sites.
 
 ### Projects
 
+- [Portfolio Hub](https://www.mjyoke1111.biz.id/): main overview of finished work and live counts across projects.
 - [Free AI Model Hunter](https://free-ai-model-hunter.vercel.app/): provider access directory. Terms and availability need current provider checks.
 - [AI Model Reviewer](https://mr.mjyoke1111.biz.id/): creative-output gallery and recorded run details. Judge scores are provisional, not a universal ranking.
 - [AI Game Studio](https://games.mjyoke1111.biz.id/): browser games and build records. Device support varies.
 - [JevLab](https://jev.lab.mjyoke1111.biz.id/): experiment methods and recorded-answer replays.
+- [Labs Hub](https://lab.mjyoke1111.biz.id/): measured agent-evaluation labs hub.
 
-Links were opened during a browser check on 11 October 2026. That check confirms these pages were reachable, not every feature, claim or result. Read JevLab's methods and source evidence before using a result.
+Links were verified HTTP 200 on 26 November 2026. Availability can change, and a live page does not guarantee every feature or claim; read each project's own evidence before relying on it. See [SECURITY.md](SECURITY.md) to report issues.
 
 ### Local preview
 
