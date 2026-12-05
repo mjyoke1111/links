@@ -1,7 +1,20 @@
 <div align="center">
 
-<img src=".github/assets/banner.png" alt="Project Links: A static links homepage for the studio&#x27;s public project sites." width="100%">
+<img src=".github/assets/brand/banner.png" alt="Project Links: A static links homepage for the studio&#x27;s public project sites." width="100%">
 
+
+
+<!-- vet-brand-kit:start -->
+<p align="center">
+  <img src=".github/assets/brand/logo.svg" alt="Studio Links Directory logo" width="60" height="60">
+</p>
+
+<p align="center">
+  <a href="https://mjyoke1111.github.io/links/"><img src=".github/assets/brand/btn-live.svg" alt="Open Directory"></a>
+  <a href="https://www.mjyoke1111.biz.id/"><img src=".github/assets/brand/btn-portfolio.svg" alt="Portfolio Hub"></a>
+  <a href="SECURITY.md"><img src=".github/assets/brand/btn-security.svg" alt="Security"></a>
+</p>
+<!-- vet-brand-kit:end -->
 <br>
 
 <img src=".github/assets/logo.svg" alt="Project Links logo" width="72" height="72">
@@ -15,6 +28,13 @@
 <a href="https://mjyoke1111.github.io/links/"><b>Live site</b></a>
 
 </div>
+
+
+<!-- vet-poster:start -->
+<p align="center">
+  <img src=".github/assets/brand/poster.png" alt="Studio Links Directory architecture overview" width="100%">
+</p>
+<!-- vet-poster:end -->
 
 ## Overview
 
