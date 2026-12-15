@@ -58,8 +58,12 @@ A static links homepage for public project sites.
 - [AI Game Studio](https://games.mjyoke1111.biz.id/): browser games and build records. Device support varies.
 - [JevLab](https://jev.lab.mjyoke1111.biz.id/): experiment methods and recorded-answer replays.
 - [Labs Hub](https://lab.mjyoke1111.biz.id/): measured agent-evaluation labs hub.
+- [DSH WorkBuddy Pro](https://mjyoke1111.github.io/dsh-workbuddy-pro/): multi-account DeepSeek Harness provider with `rust/wbpro-fast` N-API v3 acceleration (5.03× SSE, 382 dual-mode tests).
+- [DSH Feather (`dsh-Go`)](https://mjyoke1111.github.io/dsh-Go/): lightweight multi-platform client (`v3.1.0`, 12.10 MB APK, >3,100× C11/SIMD SSH crypto, `rust/feather-fast` C-ABI).
+- [G Photos Ultimate](https://mjyoke1111.github.io/gphotos-ultimate/): Morphe patch bundle for Google Photos 8.0.0–8.4.0 with 174.72× SHA-1 hex and 531 automated checks.
+- [GitHub Pages Open-Source Hub](https://mjyoke1111.github.io/): root hub and `llms.txt` for all public repositories, harness plugins, and Morphe bundles.
 
-Links were verified HTTP 200 on 26 November 2026. Availability can change, and a live page does not guarantee every feature or claim; read each project's own evidence before relying on it. See [SECURITY.md](SECURITY.md) to report issues.
+Links were updated on 15 December 2026. Availability can change, and a live page does not guarantee every feature or claim; read each project's own evidence before relying on it. See [SECURITY.md](SECURITY.md) to report issues.
 
 ### Local preview
 
@@ -73,9 +77,11 @@ Open `http://127.0.0.1:8000`. This is a static HTML/CSS site with an original SV
 
 This repository publishes the hub only. It does not publish the linked products' source or grant rights to their content. Keep keys, credentials and private files out of this repository. Review each project's own evidence and limitations before relying on it.
 
-## What's new this week
+## What's new
 
-3 commits landed between 19 and 26 October 2026. Highlights, newest first:
+Highlights, newest first:
+
+- Added Rust-accelerated DeepSeek Harness (`DSH WorkBuddy Pro`, `DSH Feather`), `G Photos Ultimate`, and the root GitHub Pages open-source hub to `index.html` and `README.md` (15 December 2026)
 
 - Add Apache-2.0 licence; update README licence section and badge (`d1266a1`)
 - docs: professional README homepage with banner, logo and badges (`5dcd667`)
