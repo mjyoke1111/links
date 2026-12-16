@@ -65,9 +65,11 @@ A static links homepage for public project sites.
 - [DSH WorkBuddy Pro](https://mjyoke1111.github.io/dsh-workbuddy-pro/): multi-account DeepSeek Harness provider with `rust/wbpro-fast` N-API v3 acceleration (5.03× SSE, 382 dual-mode tests).
 - [DSH Feather (`dsh-Go`)](https://mjyoke1111.github.io/dsh-Go/): lightweight multi-platform client (`v3.1.0`, 12.10 MB APK, >3,100× C11/SIMD SSH crypto, `rust/feather-fast` C-ABI).
 - [G Photos Ultimate](https://mjyoke1111.github.io/gphotos-ultimate/): Morphe patch bundle for Google Photos 8.0.0–8.4.0 with 174.72× SHA-1 hex and 531 automated checks.
+- [X Enhanced](https://mjyoke1111.github.io/x-enhanced/): focused `v4.2.0` Morphe bundle (`79` stock-first patches for X `12.48–12.51`) with master `Auto-translate everywhere`, instant translation, Post Filter v3, Mount/Clone, and 813 verified tests.
+- [MJYOKE Morphe Patches](https://mjyoke1111.github.io/mjyoke-morphe-patches/): unified `v4.3.0` stock-first Morphe source (`101` patches: `79` X Enhanced + `22` G Photos Ultimate) with `rust/morphe-audit-fast` (27.09×).
 - [GitHub Pages Open-Source Hub](https://mjyoke1111.github.io/): root hub and `llms.txt` for all public repositories, harness plugins, and Morphe bundles.
 
-Links were updated on 15 December 2026. Availability can change, and a live page does not guarantee every feature or claim; read each project's own evidence before relying on it. See [SECURITY.md](SECURITY.md) to report issues.
+Links were updated on 17 December 2026. Availability can change, and a live page does not guarantee every feature or claim; read each project's own evidence before relying on it. See [SECURITY.md](SECURITY.md) to report issues.
 
 ### Local preview
 
@@ -84,6 +86,8 @@ This repository publishes the hub only. It does not publish the linked products'
 ## What's new
 
 Highlights, newest first:
+
+- Added `X Enhanced` (`v4.2.0`) and `MJYOKE Morphe Patches` (`v4.3.0`) GitHub Pages sites to `index.html` and `README.md` (17 December 2026)
 
 - Added Rust-accelerated DeepSeek Harness (`DSH WorkBuddy Pro`, `DSH Feather`), `G Photos Ultimate`, and the root GitHub Pages open-source hub to `index.html` and `README.md` (15 December 2026)
 
