@@ -24,6 +24,9 @@
 **A static links homepage for the studio's public project sites.**
 
 <a href="https://mjyoke1111.github.io/links/"><img alt="live: mjyoke1111.github.io/links" src="https://img.shields.io/badge/live-mjyoke1111.github.io%2Flinks-2ea44f?style=flat-square"></a> <a href="LICENSE"><img alt="licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-7fd3b4?style=flat-square"></a>
+<a href="https://github.com/mjyoke1111/links/stargazers"><img src="https://img.shields.io/github/stars/mjyoke1111/links?style=for-the-badge&color=FBBF24&label=Stars" alt="GitHub Stars"></a>
+<a href="https://github.com/mjyoke1111/links/network/members"><img src="https://img.shields.io/github/forks/mjyoke1111/links?style=for-the-badge&color=38BDF8&label=Forks" alt="GitHub Forks"></a>
+<a href="https://buymeacoffee.com/mjyoke1111"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
 
 <a href="https://mjyoke1111.github.io/links/"><b>Live site</b></a>
 
@@ -114,6 +117,17 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 This is a studio repository maintained by its owner and the studio's agents. Open an issue to report a problem or suggest a change; for code or content changes, open a pull request from a feature branch against the default branch with a short description of what changed and how it was checked. Keep secrets, tokens and personal data out of commits (every change is scanned with gitleaks).
 
+
+## Support
+
+<p align="center">
+  If <strong>Project Links</strong> saves you time, consider supporting ongoing development:
+</p>
+<p align="center">
+  <a href="https://buymeacoffee.com/mjyoke1111" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="48">
+  </a>
+</p>
 ## Licence
 
 Licensed under the [Apache License, Version 2.0](LICENSE). Copyright 2026 mjyoke1111; see [NOTICE](NOTICE).
