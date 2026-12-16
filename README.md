@@ -24,6 +24,7 @@
 **A static links homepage for the studio's public project sites.**
 
 <a href="https://mjyoke1111.github.io/links/"><img alt="live: mjyoke1111.github.io/links" src="https://img.shields.io/badge/live-mjyoke1111.github.io%2Flinks-2ea44f?style=flat-square"></a> <a href="LICENSE"><img alt="licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-7fd3b4?style=flat-square"></a>
+<a href="LICENSE"><img src="https://img.shields.io/github/license/mjyoke1111/links?style=for-the-badge&color=A78BFA&label=License" alt="License"></a>
 <a href="https://github.com/mjyoke1111/links/stargazers"><img src="https://img.shields.io/github/stars/mjyoke1111/links?style=for-the-badge&color=FBBF24&label=Stars" alt="GitHub Stars"></a>
 <a href="https://github.com/mjyoke1111/links/network/members"><img src="https://img.shields.io/github/forks/mjyoke1111/links?style=for-the-badge&color=38BDF8&label=Forks" alt="GitHub Forks"></a>
 <a href="https://buymeacoffee.com/mjyoke1111"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
