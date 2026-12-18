@@ -57,7 +57,7 @@ A static links homepage for public project sites.
 ### Projects
 
 - [Portfolio Hub](https://portfolio.mjyoke1111.xyz/): main overview of finished work and live counts across projects.
-- [Free AI Model Hunter](https://free-ai-model-hunter.vercel.app/): provider access directory. Terms and availability need current provider checks.
+- [Free AI Model Hunter](https://hunter.mjyoke1111.xyz/): provider access directory. Terms and availability need current provider checks.
 - [AI Model Reviewer](https://reviews.mjyoke1111.xyz/): creative-output gallery and recorded run details. Judge scores are provisional, not a universal ranking.
 - [AI Game Studio](https://games.mjyoke1111.xyz/): browser games and build records. Device support varies.
 - [JevLab](https://jev.mjyoke1111.xyz/): experiment methods and recorded-answer replays.
