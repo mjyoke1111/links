@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://mjyoke1111.github.io/links/"><img src=".github/assets/brand/btn-live.svg" alt="Open Directory"></a>
-  <a href="https://www.mjyoke1111.biz.id/"><img src=".github/assets/brand/btn-portfolio.svg" alt="Portfolio Hub"></a>
+  <a href="https://mjyoke1111.xyz/"><img src=".github/assets/brand/btn-live.svg" alt="Open Directory"></a>
+  <a href="https://portfolio.mjyoke1111.xyz/"><img src=".github/assets/brand/btn-portfolio.svg" alt="Portfolio Hub"></a>
   <a href="SECURITY.md"><img src=".github/assets/brand/btn-security.svg" alt="Security"></a>
 </p>
 <!-- vet-brand-kit:end -->
@@ -23,13 +23,13 @@
 
 **A static links homepage for the studio's public project sites.**
 
-<a href="https://mjyoke1111.github.io/links/"><img alt="live: mjyoke1111.github.io/links" src="https://img.shields.io/badge/live-mjyoke1111.github.io%2Flinks-2ea44f?style=flat-square"></a> <a href="LICENSE"><img alt="licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-7fd3b4?style=flat-square"></a>
+<a href="https://mjyoke1111.xyz/"><img alt="live: mjyoke1111.xyz" src="https://img.shields.io/badge/live-mjyoke1111.xyz-2ea44f?style=flat-square"></a> <a href="LICENSE"><img alt="licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-7fd3b4?style=flat-square"></a>
 <a href="LICENSE"><img src="https://img.shields.io/github/license/mjyoke1111/links?style=for-the-badge&color=A78BFA&label=License" alt="License"></a>
 <a href="https://github.com/mjyoke1111/links/stargazers"><img src="https://img.shields.io/github/stars/mjyoke1111/links?style=for-the-badge&color=FBBF24&label=Stars" alt="GitHub Stars"></a>
 <a href="https://github.com/mjyoke1111/links/network/members"><img src="https://img.shields.io/github/forks/mjyoke1111/links?style=for-the-badge&color=38BDF8&label=Forks" alt="GitHub Forks"></a>
 <a href="https://buymeacoffee.com/mjyoke1111"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
 
-<a href="https://mjyoke1111.github.io/links/"><b>Live site</b></a>
+<a href="https://mjyoke1111.xyz/"><b>Live site</b></a>
 
 </div>
 
@@ -52,16 +52,16 @@ Project Links is a single static page that points to every public project site: 
 
 A static links homepage for public project sites.
 
-[Open the hub](https://mjyoke1111.github.io/links/)
+[Open the hub](https://mjyoke1111.xyz/)
 
 ### Projects
 
-- [Portfolio Hub](https://www.mjyoke1111.biz.id/): main overview of finished work and live counts across projects.
+- [Portfolio Hub](https://portfolio.mjyoke1111.xyz/): main overview of finished work and live counts across projects.
 - [Free AI Model Hunter](https://free-ai-model-hunter.vercel.app/): provider access directory. Terms and availability need current provider checks.
-- [AI Model Reviewer](https://mr.mjyoke1111.biz.id/): creative-output gallery and recorded run details. Judge scores are provisional, not a universal ranking.
-- [AI Game Studio](https://games.mjyoke1111.biz.id/): browser games and build records. Device support varies.
-- [JevLab](https://jev.lab.mjyoke1111.biz.id/): experiment methods and recorded-answer replays.
-- [Labs Hub](https://lab.mjyoke1111.biz.id/): measured agent-evaluation labs hub.
+- [AI Model Reviewer](https://reviews.mjyoke1111.xyz/): creative-output gallery and recorded run details. Judge scores are provisional, not a universal ranking.
+- [AI Game Studio](https://games.mjyoke1111.xyz/): browser games and build records. Device support varies.
+- [JevLab](https://jev.mjyoke1111.xyz/): experiment methods and recorded-answer replays.
+- [Labs Hub](https://labs.mjyoke1111.xyz/): measured agent-evaluation labs hub.
 - [DSH WorkBuddy Pro](https://mjyoke1111.github.io/dsh-workbuddy-pro/): multi-account DeepSeek Harness provider with `rust/wbpro-fast` N-API v3 acceleration (5.03× SSE, 382 dual-mode tests).
 - [DSH Feather (`dsh-Go`)](https://mjyoke1111.github.io/dsh-Go/): lightweight multi-platform client (`v3.1.0`, 12.10 MB APK, >3,100× C11/SIMD SSH crypto, `rust/feather-fast` C-ABI).
 - [G Photos Ultimate](https://mjyoke1111.github.io/gphotos-ultimate/): Morphe patch bundle for Google Photos 8.0.0–8.4.0 with 174.72× SHA-1 hex and 531 automated checks.
@@ -107,8 +107,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## Usage
 
-- **Visit:** the live page is at [mjyoke1111.github.io/links](https://mjyoke1111.github.io/links/).
-- **Add or edit a project:** change its entry in `index.html` (name, link and one-line note), preview locally, then open a pull request. GitHub Pages republishes the page once the change is merged.
+- **Visit:** the live page is at [mjyoke1111.xyz](https://mjyoke1111.xyz/).
+- **Add or edit a project:** change its entry in `index.html` (name, link and one-line note), preview locally, then open a pull request. GitHub Pages republishes the legacy copy after merge; deploy the same static files to Cloudflare Pages to update the primary hub.
 - **How it fits together:** see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Tech stack
@@ -137,4 +137,4 @@ This is a studio repository maintained by its owner and the studio's agents. Ope
 
 Licensed under the [Apache License, Version 2.0](LICENSE). Copyright 2026 mjyoke1111; see [NOTICE](NOTICE).
 
-<div align="center"><sub>Part of the <a href="https://www.mjyoke1111.biz.id">mjyoke1111</a> studio.</sub></div>
+<div align="center"><sub>Part of the <a href="https://portfolio.mjyoke1111.xyz">mjyoke1111</a> studio.</sub></div>
